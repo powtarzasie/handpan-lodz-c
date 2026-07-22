@@ -546,3 +546,19 @@ body{background-image:none;background:radial-gradient(120% 90% at 50% -8%,#17294
 /* kolaż „polaroid" — jasny na ciemnym tle */
 .kolaz__zdjecie{background:#F4E9D2}
 .kolaz__zdjecie figcaption{color:#231a10}
+/* BILETY jako jasne „kartki papieru" na ciemnym tle (jak makieta C) */
+.bilet{background:#F6EFDD;border:1.5px solid rgba(20,30,55,.18);color:#1B2A47;box-shadow:0 22px 46px -22px #000c}
+.bilet__dzien{color:#1B2A47}
+.bilet__miesiac{color:#A85A24}
+.bilet__meta{color:#28324a}
+.bilet__meta .etykieta{color:#2f6f68}
+.bilet__mapa,.bilet__akcje a{color:#8C4A1C}
+.zetony span{color:#245b55;background:rgba(51,112,107,.12);border-color:rgba(51,112,107,.35)}
+.bilet--najblizsze{background:linear-gradient(180deg,#FFF6E4,#F6EFDD 62%);border:2px solid var(--zloto);box-shadow:0 0 0 4px rgba(231,182,103,.14),0 24px 50px -22px rgba(231,182,103,.45)}
+.bilet__stempel{background:#fffbf0;color:#B23B2E}
+.bilet__odznaka{background:var(--zloto);color:#231a06}
+.bilet__odznaka--kolejne{background:#F6EFDD;color:#2f6f68;border:1.5px solid rgba(51,112,107,.5)}
+.bilet--minione{filter:grayscale(.3) opacity(.6)}
+/* złote gwiazdki-akcenty przy dopiskach */
+.dopisek::before{content:"✦ "}.dopisek::after{content:" ✦"}
+.dopisek{color:var(--zloto)}
